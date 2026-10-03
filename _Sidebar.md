@@ -21,7 +21,7 @@
 * [PUNKT // THEORY](https://github.com/sololys/epistemic-architectures)
 * [BANE // NOISE](https://github.com/sololys/epistemic-architectures-notes)
 * [Ω // DEMONSTRATORS](https://github.com/sololys/ky-rox-public-demonstrators)
-* [BIO-INORGANIC SEED](https://github.com/sololys/femos-biomimetic-nitrogenase)
+* [OPERATIONAL HARNESS](https://github.com/sololys/loop-engineering)
 
 ---
 

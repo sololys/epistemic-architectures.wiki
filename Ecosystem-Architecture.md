@@ -18,11 +18,11 @@ The Sololys research ecosystem enforces an uncompromising separation between the
                ┌───────────────────────────────────────────┼───────────────────────────────────────────┐
                ▼                                           ▼                                           ▼
 ┌───────────────────────────────┐           ┌───────────────────────────────┐           ┌───────────────────────────────┐
-│         BANE // NOISE         │           │     Ω // CONSEQUENCE POP      │           │      BIO-INORGANIC SEED       │
-│  epistemic-architectures-notes│           │  ky-rox-public-demonstrators  │           │ femos-biomimetic-nitrogenase  │
-│  • Exploratory path-field     │           │  • Deterministic demonstrators│           │  • Electrocatalysis: N₂ → NH₃ │
-│  • Working notes & sketches   │           │  • Brahman.1 verification     │           │  • FeMoco cluster validation  │
-│  • Non-canonical by design    │           │  • Zero-dependency audit sink │           │  • QSA 5V hardware actuation  │
+│         BANE // NOISE         │           │     Ω // CONSEQUENCE POP      │           │      OPERATIONAL HARNESS      │
+│  epistemic-architectures-notes│           │  ky-rox-public-demonstrators  │           │        loop-engineering       │
+│  • Exploratory path-field     │           │  • Deterministic demonstrators│           │  • Autonomous code agents     │
+│  • Working notes & sketches   │           │  • Brahman.1 verification     │           │  • Strict eval frameworks     │
+│  • Non-canonical by design    │           │  • Zero-dependency audit sink │           │  • Local-first CLI tooling    │
 └───────────────────────────────┘           └───────────────────────────────┘           └───────────────────────────────┘
 ```
 
@@ -48,8 +48,8 @@ WITNESS      != AUTHORITY
 3. **`ky-rox-public-demonstrators` (`Ω // CONSEQUENCE POP`):**  
    The frozen attestation sink. Contains sanitized, zero-dependency Python demonstrators illustrating fail-closed state machines and divergence checks. Governed by a strict 25-file allowlist.
 
-4. **`femos-biomimetic-nitrogenase` (`BIO-INORGANIC SEED`):**  
-   The physical realization domain. Focuses on the catalytic reduction of atmospheric nitrogen via synthetic iron-molybdenum-sulfur clusters. Governed by quantum state actuation (QSA) and strict isotopic/thermodynamic admissibility gates.
+4. **`loop-engineering` (`OPERATIONAL HARNESS`):**  
+   The autonomous execution harness. Contains deterministic CLI tools (`loop-audit`, `loop-init`, `loop-sync`), maker/checker subagent split, strict evaluation frameworks, and fail-closed circuit breakers.
 
 ---
 

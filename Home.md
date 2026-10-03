@@ -65,7 +65,7 @@ To prevent epistemic contamination, the research ecosystem strictly isolates its
 | **READ** | [`sololys/epistemic-architectures`](https://github.com/sololys/epistemic-architectures) | **PUNKT // THEORY** · Stable definitions, formal framing, and citation anchor |
 | **RUN** | [`sololys/ky-rox-public-demonstrators`](https://github.com/sololys/ky-rox-public-demonstrators) | **Ω // CONSEQUENCE POP** · Deterministic public software demonstrators (Brahman.1) |
 | **EXPLORE** | [`sololys/epistemic-architectures-notes`](https://github.com/sololys/epistemic-architectures-notes) | **BANE // NOISE** · Working notes, sketches, and non-canonical exploratory extensions |
-| **APPLY** | [`sololys/femos-biomimetic-nitrogenase`](https://github.com/sololys/femos-biomimetic-nitrogenase) | **BIO-INORGANIC SEED** · FeMoco catalytic validation & quantum state actuation (QSA) |
+| **HARNESS** | [`sololys/loop-engineering`](https://github.com/sololys/loop-engineering) | **OPERATIONAL HARNESS** · Autonomous Code Agent Tooling, Strict Evals & CLI Utilities |
 
 ---
 
